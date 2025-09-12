@@ -1,32 +1,27 @@
 # 👋 Hi, I'm Mohamed Reda | Flutter Developer  
 
-💻 **Flutter Developer** | 🎯 Clean Architecture Enthusiast | 🏆 ECPC Finalist | 🌍 From Egypt  
+💻 **Software Engineer (Flutter Developer)** | 🎯 Clean Architecture Enthusiast | 🏆 ECPC Finalist | 🌍 From Egypt  
 
 ---
 
 ## 👨‍💻 About Me
-- 2+ years of experience in **Flutter & mobile app development**.  
-- Passionate about **Clean Code, SOLID principles, and scalable apps**.  
-- Strong background in **algorithms & problem-solving** (ECPC Finalist).  
+- Software Engineer with 2+ years of experience in **mobile application development** using Flutter & Dart.  
+- Skilled in **Clean Code, SOLID principles, and scalable system design**.  
+- Strong background in **algorithms, data structures, and problem-solving** (ECPC Finalist).  
+- Experienced in integrating APIs, Firebase, and offline-first architecture.  
 - Published multiple applications on **Google Play**.  
 
 ---
 
-## 🛠 Tech Skills  
+## 🛠 Skills  
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)  
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)  
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)  
-![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white)  
-![Drift](https://img.shields.io/badge/Drift-4CAF50?logo=database&logoColor=white)  
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)  
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)  
-
-- **Mobile:** Flutter, Bloc, Riverpod, Cubit  
-- **Backend:** REST APIs, Firebase  
-- **Databases:** Drift, SQLite, Hive, Shared Preferences  
-- **Tools:** Git, GitHub, Postman  
+**Languages:** Arabic (Native), English (Acceptable)  
+**Programming Languages & Tools:** C, C++, Java, Dart, Postman, Git, GitHub  
+**Core Concepts:** OOP, Data Structures, Algorithms, Networks, SOLID, Clean Architecture  
+**Frontend Development:** Flutter, SignalR, Bloc / Cubit, Riverpod, Notifications, Localization, Google Maps  
+**Deployment:** Google Play Store, Apple Store (iOS/macOS)  
+**Databases & Storage:** Drift, SQLite, Hive, Shared Preferences, Firebase  
+**Soft Skills:** Teamwork, Problem-Solving, Time Management  
 
 ---
 
@@ -37,6 +32,7 @@ A **ride-booking application** with multi-step booking, **real-time maps, trip t
 
 ### 🎓 [The Winner](https://play.google.com/store/apps/details?id=com.thewinner.app)  
 An **e-learning platform** providing structured, level-based content and **real-time progress tracking**.  
+
 ---
 
 ## 📊 GitHub Stats  
