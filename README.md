@@ -15,13 +15,39 @@
 
 ## 🛠 Skills  
 
-**Languages:** Arabic (Native), English (Acceptable)  
-**Programming Languages & Tools:** C, C++, Java, Dart, Postman, Git, GitHub  
-**Core Concepts:** OOP, Data Structures, Algorithms, Networks, SOLID, Clean Architecture  
-**Frontend Development:** Flutter, SignalR, Bloc / Cubit, Riverpod, Notifications, Localization, Google Maps  
-**Deployment:** Google Play Store, Apple Store (iOS/macOS)  
-**Databases & Storage:** Drift, SQLite, Hive, Shared Preferences, Firebase  
-**Soft Skills:** Teamwork, Problem-Solving, Time Management  
+**🌐 Languages**  
+- Arabic (Native)  
+- English (Acceptable)  
+
+**💻 Programming Languages & Tools**  
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)  
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)  
+![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)  
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)  
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)  
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)  
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)  
+
+**📘 Core Concepts**  
+- OOP, Data Structures, Algorithms, Networks  
+- SOLID Principles, Clean Architecture  
+
+**📱 Frontend Development**  
+- Flutter, SignalR, Bloc / Cubit, Riverpod  
+- Notifications, Localization, Google Maps  
+
+**🚀 Deployment**  
+- Google Play Store  
+- Apple Store (iOS/macOS)  
+
+**🗄 Databases & Storage**  
+![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white)  
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)  
+- Drift, Hive, Shared Preferences  
+
+**🤝 Soft Skills**  
+- Teamwork, Problem-Solving, Time Management  
+
 
 ---
 
